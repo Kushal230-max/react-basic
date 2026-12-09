@@ -1,0 +1,20 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: rgb(177, 16, 16);
+  background-color: grey;
+
+}
+ html, body{
+  height: 100%;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+ }
+
+ .card{
+  background-color: pink;
+  margin: 20px;
+  border-radius: 10px;
+  padding: 20px;
+ }

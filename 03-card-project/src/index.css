@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body,
+html,
+#root {
+  width: 100%;
+  min-height: 100%;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+.parent {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  background: #ececec;
+  padding: 24px;
+}
+
+.card {
+  width: min(330px, calc(100vw - 48px));
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 12px 30px rgb(0 0 0 / 10%);
+  color: #171717;
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.top img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border: 1px solid #ededed;
+  border-radius: 50%;
+  background: #ffffff;
+  padding: 6px;
+}
+
+.top button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #e4e4e4;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #252525;
+  padding: 8px 11px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.top button svg {
+  width: 15px;
+  height: 15px;
+}
+
+.center {
+  margin-top: 18px;
+  padding: 0 2px;
+}
+
+.center h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #555555;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.center h3 span {
+  color: #9a9a9a;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.center > h2 {
+  margin: 7px 0 12px;
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+.center > div {
+  display: flex;
+  gap: 8px;
+}
+
+.center > div h3 {
+  border-radius: 6px;
+  background: #f1f1f1;
+  padding: 5px 8px;
+  color: #686868;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: lowercase;
+}
+
+.bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: auto;
+  border-top: 1px solid #eeeeee;
+  padding-top: 14px;
+}
+
+.bottom h3 {
+  font-size: 17px;
+}
+
+.bottom p {
+  margin-top: 3px;
+  color: #8a8a8a;
+  font-size: 11px;
+}
+
+.bottom button {
+  border: 0;
+  border-radius: 8px;
+  background: #111111;
+  color: #ffffff;
+  padding: 10px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}

@@ -1,0 +1,129 @@
+import React from 'react'
+
+import Card from './components/Card'
+
+export const array = [
+  {
+    id: 1,
+    brandLogo: "data:image/png;base64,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",
+    companyName: "Meta",
+    datePosted: "5 days ago",
+    post: "Frontend Engineer, React",
+    tag1: "Full Time",
+    tag2: "Senior Level",
+    pay: 85,
+    location: "Menlo Park, USA",
+  },
+  {
+    id: 2,
+    brandLogo: "data:image/png;base64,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",
+    companyName: "Apple",
+    datePosted: "2 weeks ago",
+    post: "iOS & SwiftUI Developer",
+    tag1: "Full Time",
+    tag2: "Mid Level",
+    pay: 78,
+    location: "Cupertino, USA",
+  },
+  {
+    id: 3,
+    brandLogo: "data:image/png;base64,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",
+    companyName: "Amazon",
+    datePosted: "3 days ago",
+    post: "Cloud Support & Backend Intern",
+    tag1: "Part Time",
+    tag2: "Junior Level",
+    pay: 38,
+    location: "Bengaluru, India",
+  },
+  {
+    id: 4,
+    brandLogo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAAh1BMVEUAAACxBg/lCRS2Bg////8kJCSGBAvoCRS9BhCBBAurBg4KAAE7AgXtCRVfBAioBg6jBg6aBQ0aAQKQBQx8BArr6+vPz88/Pz+QkJBYWFjbCBPQCBIRAAHHCBFUAweZmZmqqqoqAgNHAwZ0BApmAwi1tbWhoaFHR0dnZ2dtBAk0AgUvAgUkAQNDGG3HAAAER0lEQVR4nO2cW5OiMBSEA8wAokgQr7jqjDo3Z///79tExwtJo/uwpNkq+sUXivoqfU7SYIh4+tFkOl88C5qeF/Pp5Mwifn43Mx7QWbNNBWrK5jlreoV6YbNc9XKGemGT3OrlBNUa706aHqHYFKY01IYNYWrzJCYtmAuqmk1EyypKayrmbARbc7FgI9haCOJ6V6cWInXq1KlTJyfaDi3tfxnXDGy9NgqVp5Gp9Kt6Sd9LTHnjRqGGqW8qWhlQgWcq6DULtYwsqnJLhtpnNlRakKG+ivKRf+6hduEKDFWluQhQRW6XeppzocZ5CPxb9tlQse2fP6RC9WQhbaaKf+6hwgz653OhEuUfKPU1FcqTRQGWGo8KFcg8tJeaaHmgQin/PDB/7rhQyj+7/6KACuXJfAyiQsqFUpNCAvrvkuMoUMq/EPgXU6GUfygq+Oepqh8zoFT/oagXcqGwf0sqlO4/FPUOVCjVf3eiHglK+1eCpeaVCaX7D0S9aEiFUv2Xg6JKuFCy6Nn950dUKOVfLwClvqdCZTmMegkVSvdf3VsFGpTuvwCU+lcNVPjwxv8CSvsHKn1FhVL+1UU9HpT2LwP9V1ChavyLqVD1UY8JleGoV1ChkhwtNVFJhVLP7zDqbQV4cHAGVRv1LCaHUMo/GPW+EyKUjgog6qVraVE5hMpw1MuKjAil/Bvb/ef7hSRCqf5DUS9KctM/l1B6qQHPDyvLP5dQNVHPz03/XEIdozp6qjH9cwql/AuBf6Xpn1MoHfXs+dOPzP5zCqXziwT9Fxv+uYWqiXpLo9TdQulHZRT1ZHWpcQul+w9FvTjPiFDKvzEYqbJa6o6hdP+hpUZWSt0xlB4quFeh4p9rqCTPv8EfSGWl/1xDqVIXaKqq+OccKpP9NfLvdqlxDpVkIwGWmkrUcw7lJSMBX6Dd+OceyhuJtT1Qlf5zDxWMxC+01Nz0HwUK+Zd6V//cQ8UKagSKanntPw6UuB/VSVC7u1GPBLVFe4Uu/UeCEmCvQnTxjwUF/Esv/rGgBIx6GRnKs4fKzyQZagiK6hzVaVD3oh4NCkW99CfqEaB+dllvYdQjQ8God/KPCAWign+KekSo+qhHhBK1UY8JFdZFPQLUdeMwjHpsKLStWEoy1BgMVaD8axiqdxdqUBP1qFDIv1T1Hxdqj6MeF0rYha6jXtOb5B9Agaigoh4Zag+jnseFGqG9QmwoGPWyjAx1gG9lm/1q7SEUeqtQyl3N7VxBoajnfdXcrhGoQMmA2vrp8cPEW/+WDqA0iVJw/BNybFrTy7x4tVRoJx0/ltw3CjVOpALZDbfff3HxYb0LZRCvSr/ZZeb18Lv/+KqqRoP1oAmWTp06der0H6iFZ+A8t/MAo1Ye9dTKQ7EmH2wGUx+Tdh601s4j6dp5eN/TG5vjVm/nAyFbRPXW7qMzld5bMDN8vBsnnz5NppvP2TNNs8/N9TjWP0UdW7YSnYhYAAAAAElFTkSuQmCC",
+    companyName: "Netflix",
+    datePosted: "1 week ago",
+    post: "UI Platform Engineer",
+    tag1: "Full Time",
+    tag2: "Senior Level",
+    pay: 110,
+    location: "Los Gatos, USA",
+  },
+  {
+    id: 5,
+    brandLogo: "https://logo.clearbit.com/google.com",
+    companyName: "Google",
+    datePosted: "10 weeks ago",
+    post: "Associate Software Engineer",
+    tag1: "Full Time",
+    tag2: "Junior Level",
+    pay: 62,
+    location: "Hyderabad, India",
+  },
+  {
+    id: 6,
+    brandLogo: "https://logo.clearbit.com/microsoft.com",
+    companyName: "Microsoft",
+    datePosted: "4 days ago",
+    post: "Full Stack Developer (TypeScript/React)",
+    tag1: "Full Time",
+    tag2: "Mid Level",
+    pay: 72,
+    location: "Redmond, USA",
+  },
+  {
+    id: 7,
+    brandLogo: "https://logo.clearbit.com/nvidia.com",
+    companyName: "NVIDIA",
+    datePosted: "6 days ago",
+    post: "CUDA & AI Systems Engineer",
+    tag1: "Full Time",
+    tag2: "Senior Level",
+    pay: 95,
+    location: "Santa Clara, USA",
+  },
+  {
+    id: 8,
+    brandLogo: "https://logo.clearbit.com/uber.com",
+    companyName: "Uber",
+    datePosted: "3 weeks ago",
+    post: "Frontend Web Engineer",
+    tag1: "Part Time",
+    tag2: "Junior Level",
+    pay: 45,
+    location: "Mumbai, India",
+  },
+  {
+    id: 9,
+    brandLogo: "https://logo.clearbit.com/stripe.com",
+    companyName: "Stripe",
+    datePosted: "8 days ago",
+    post: "Product Engineer, Dashboard",
+    tag1: "Full Time",
+    tag2: "Mid Level",
+    pay: 82,
+    location: "Seattle, USA",
+  },
+  {
+    id: 10,
+    brandLogo: "https://logo.clearbit.com/airbnb.com",
+    companyName: "Airbnb",
+    datePosted: "2 days ago",
+    post: "Design Systems Engineer",
+    tag1: "Full Time",
+    tag2: "Senior Level",
+    pay: 92,
+    location: "San Francisco, USA",
+  },
+];
+
+const App = () => {
+
+  return (
+    <div className="parent">
+     {array.map(function(elem){
+      return <Card name={elem.companyName} date={elem.datePosted} pay={elem.pay} logo={elem.brandLogo} tag1={elem.tag1} tag2={elem.tag2} post={elem.post} location={elem.location}/>
+     })}
+    </div>
+  )
+}
+
+export default App
